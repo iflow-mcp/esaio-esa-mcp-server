@@ -1,11 +1,11 @@
 {
-  "name": "@esaio/esa-mcp-server",
+  "name": "@iflow-mcp/esaio-esa-mcp-server",
   "version": "0.4.0",
   "description": "Official MCP server for esa.io - STDIO transport version",
   "main": "bin/index.js",
   "type": "module",
   "bin": {
-    "esa-mcp-server": "bin/index.js"
+    "iflow-mcp_esaio-esa-mcp-server": "bin/index.js"
   },
   "files": [
     "bin",
@@ -19,12 +19,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/esaio/esa-mcp-server.git"
+    "url": "git+https://github.com/iflow-mcp/esaio-esa-mcp-server.git"
   },
   "bugs": {
-    "url": "https://github.com/esaio/esa-mcp-server/issues"
+    "url": "https://github.com/iflow-mcp/esaio-esa-mcp-server/issues"
   },
-  "homepage": "https://github.com/esaio/esa-mcp-server#readme",
+  "homepage": "https://github.com/iflow-mcp/esaio-esa-mcp-server#readme",
   "scripts": {
     "build": "tsdown && npm run bin-check",
     "test": "vitest",
